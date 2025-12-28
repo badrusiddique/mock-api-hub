@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "fact": "The highest individual score in Test cricket is 400 not out, scored by Brian Lara against England in 2004.",
+    "category": "Records",
+    "tags": ["batting", "test cricket", "records"]
+  },
+  {
+    "id": 2,
+    "fact": "Sir Don Bradman has the highest Test batting average of 99.94, a record that has stood for over 70 years.",
+    "category": "Records",
+    "tags": ["batting", "test cricket", "legends"]
+  },
+  {
+    "id": 3,
+    "fact": "The fastest century in ODI cricket was scored by AB de Villiers off just 31 balls against West Indies in 2015.",
+    "category": "Records",
+    "tags": ["batting", "odi", "centuries"]
+  },
+  {
+    "id": 4,
+    "fact": "Cricket was first played in England in the 16th century and became the national sport by the 18th century.",
+    "category": "History",
+    "tags": ["origins", "england"]
+  },
+  {
+    "id": 5,
+    "fact": "The longest cricket match in history lasted 12 days between England and South Africa in 1939, ending in a draw.",
+    "category": "Records",
+    "tags": ["test cricket", "longest match"]
+  },
+  {
+    "id": 6,
+    "fact": "Sachin Tendulkar is the only player to score 100 international centuries across all formats.",
+    "category": "Records",
+    "tags": ["batting", "centuries", "legends"]
+  },
+  {
+    "id": 7,
+    "fact": "The cricket ball can travel at speeds exceeding 160 km/h (100 mph) when bowled by fast bowlers.",
+    "category": "Facts",
+    "tags": ["bowling", "speed"]
+  },
+  {
+    "id": 8,
+    "fact": "India won their first Cricket World Cup in 1983 under the captaincy of Kapil Dev, defeating the mighty West Indies.",
+    "category": "World Cup",
+    "tags": ["india", "world cup", "history"]
+  },
+  {
+    "id": 9,
+    "fact": "The ashes urn, contested between England and Australia, contains the burnt remains of a cricket bail.",
+    "category": "History",
+    "tags": ["ashes", "tradition", "rivalry"]
+  },
+  {
+    "id": 10,
+    "fact": "Muttiah Muralitharan holds the record for most wickets in Test cricket with 800 wickets.",
+    "category": "Records",
+    "tags": ["bowling", "wickets", "test cricket"]
+  },
+  {
+    "id": 11,
+    "fact": "The first international cricket match was played between USA and Canada in 1844.",
+    "category": "History",
+    "tags": ["first match", "international cricket"]
+  },
+  {
+    "id": 12,
+    "fact": "Virat Kohli holds the record for fastest to reach 8,000, 9,000, 10,000, and 11,000 runs in ODI cricket.",
+    "category": "Records",
+    "tags": ["batting", "odi", "virat kohli"]
+  },
+  {
+    "id": 13,
+    "fact": "The Melbourne Cricket Ground (MCG) is the largest cricket stadium in the world with a capacity of over 100,000.",
+    "category": "Stadiums",
+    "tags": ["mcg", "australia", "capacity"]
+  },
+  {
+    "id": 14,
+    "fact": "A cricket bat must not exceed 38 inches in length and 4.25 inches in width according to ICC regulations.",
+    "category": "Rules",
+    "tags": ["equipment", "regulations"]
+  },
+  {
+    "id": 15,
+    "fact": "The IPL (Indian Premier League) is the richest cricket league in the world with a brand value of over $10 billion.",
+    "category": "Leagues",
+    "tags": ["ipl", "t20", "leagues"]
+  },
+  {
+    "id": 16,
+    "fact": "Chris Gayle holds the record for the highest individual score in T20 cricket with 175 not out.",
+    "category": "Records",
+    "tags": ["batting", "t20", "centuries"]
+  },
+  {
+    "id": 17,
+    "fact": "The 'leg before wicket' (LBW) rule was introduced in 1774 to prevent batsmen from using their legs to stop the ball.",
+    "category": "Rules",
+    "tags": ["lbw", "rules", "history"]
+  },
+  {
+    "id": 18,
+    "fact": "The first Cricket World Cup was held in England in 1975 and was won by the West Indies.",
+    "category": "World Cup",
+    "tags": ["world cup", "history", "west indies"]
+  },
+  {
+    "id": 19,
+    "fact": "Rohit Sharma holds the record for the highest individual score in ODI cricket with 264 runs.",
+    "category": "Records",
+    "tags": ["batting", "odi", "records"]
+  },
+  {
+    "id": 20,
+    "fact": "The first Test match was played between Australia and England in Melbourne in 1877.",
+    "category": "History",
+    "tags": ["test cricket", "first match", "ashes"]
+  }
+]

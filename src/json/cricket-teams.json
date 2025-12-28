@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "name": "India",
+    "code": "IND",
+    "founded": 1928,
+    "captain": "Rohit Sharma",
+    "coach": "Rahul Dravid",
+    "ranking": {
+      "test": 2,
+      "odi": 1,
+      "t20": 1
+    },
+    "colors": ["Blue", "Orange"],
+    "nickname": "Men in Blue",
+    "homeGround": "Multiple venues",
+    "totalMatches": 1000,
+    "wins": 550,
+    "losses": 350,
+    "draws": 100,
+    "worldCupWins": {
+      "odi": 2,
+      "t20": 1
+    },
+    "notablePlayers": ["Sachin Tendulkar", "Virat Kohli", "MS Dhoni", "Kapil Dev"],
+    "imageUrl": "https://example.com/teams/india.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Australia",
+    "code": "AUS",
+    "founded": 1877,
+    "captain": "Pat Cummins",
+    "coach": "Andrew McDonald",
+    "ranking": {
+      "test": 1,
+      "odi": 2,
+      "t20": 3
+    },
+    "colors": ["Yellow", "Green"],
+    "nickname": "Aussies",
+    "homeGround": "Multiple venues",
+    "totalMatches": 1200,
+    "wins": 700,
+    "losses": 400,
+    "draws": 100,
+    "worldCupWins": {
+      "odi": 6,
+      "t20": 1
+    },
+    "notablePlayers": ["Don Bradman", "Shane Warne", "Ricky Ponting", "Steve Smith"],
+    "imageUrl": "https://example.com/teams/australia.jpg"
+  },
+  {
+    "id": 3,
+    "name": "England",
+    "code": "ENG",
+    "founded": 1877,
+    "captain": "Ben Stokes",
+    "coach": "Brendon McCullum",
+    "ranking": {
+      "test": 4,
+      "odi": 3,
+      "t20": 2
+    },
+    "colors": ["Navy Blue", "Red"],
+    "nickname": "Three Lions",
+    "homeGround": "Lord's",
+    "totalMatches": 1100,
+    "wins": 550,
+    "losses": 450,
+    "draws": 100,
+    "worldCupWins": {
+      "odi": 1,
+      "t20": 2
+    },
+    "notablePlayers": ["Joe Root", "Ben Stokes", "Ian Botham", "James Anderson"],
+    "imageUrl": "https://example.com/teams/england.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pakistan",
+    "code": "PAK",
+    "founded": 1952,
+    "captain": "Babar Azam",
+    "coach": "Grant Bradburn",
+    "ranking": {
+      "test": 6,
+      "odi": 5,
+      "t20": 4
+    },
+    "colors": ["Green", "White"],
+    "nickname": "Shaheens",
+    "homeGround": "National Stadium Karachi",
+    "totalMatches": 900,
+    "wins": 450,
+    "losses": 400,
+    "draws": 50,
+    "worldCupWins": {
+      "odi": 1,
+      "t20": 1
+    },
+    "notablePlayers": ["Wasim Akram", "Imran Khan", "Javed Miandad", "Babar Azam"],
+    "imageUrl": "https://example.com/teams/pakistan.jpg"
+  },
+  {
+    "id": 5,
+    "name": "South Africa",
+    "code": "SA",
+    "founded": 1889,
+    "captain": "Temba Bavuma",
+    "coach": "Rob Walter",
+    "ranking": {
+      "test": 3,
+      "odi": 6,
+      "t20": 5
+    },
+    "colors": ["Green", "Yellow"],
+    "nickname": "Proteas",
+    "homeGround": "Multiple venues",
+    "totalMatches": 700,
+    "wins": 380,
+    "losses": 280,
+    "draws": 40,
+    "worldCupWins": {
+      "odi": 0,
+      "t20": 0
+    },
+    "notablePlayers": ["AB de Villiers", "Jacques Kallis", "Dale Steyn", "Graeme Smith"],
+    "imageUrl": "https://example.com/teams/south-africa.jpg"
+  },
+  {
+    "id": 6,
+    "name": "New Zealand",
+    "code": "NZ",
+    "founded": 1930,
+    "captain": "Kane Williamson",
+    "coach": "Gary Stead",
+    "ranking": {
+      "test": 5,
+      "odi": 4,
+      "t20": 6
+    },
+    "colors": ["Black"],
+    "nickname": "Black Caps",
+    "homeGround": "Eden Park",
+    "totalMatches": 650,
+    "wins": 320,
+    "losses": 280,
+    "draws": 50,
+    "worldCupWins": {
+      "odi": 0,
+      "t20": 0
+    },
+    "notablePlayers": ["Kane Williamson", "Richard Hadlee", "Brendon McCullum", "Martin Crowe"],
+    "imageUrl": "https://example.com/teams/new-zealand.jpg"
+  },
+  {
+    "id": 7,
+    "name": "West Indies",
+    "code": "WI",
+    "founded": 1928,
+    "captain": "Kraigg Brathwaite",
+    "coach": "Andre Coley",
+    "ranking": {
+      "test": 8,
+      "odi": 9,
+      "t20": 7
+    },
+    "colors": ["Maroon"],
+    "nickname": "Windies",
+    "homeGround": "Multiple venues",
+    "totalMatches": 800,
+    "wins": 380,
+    "losses": 380,
+    "draws": 40,
+    "worldCupWins": {
+      "odi": 2,
+      "t20": 2
+    },
+    "notablePlayers": ["Viv Richards", "Brian Lara", "Garfield Sobers", "Chris Gayle"],
+    "imageUrl": "https://example.com/teams/west-indies.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Sri Lanka",
+    "code": "SL",
+    "founded": 1981,
+    "captain": "Dhananjaya de Silva",
+    "coach": "Chris Silverwood",
+    "ranking": {
+      "test": 7,
+      "odi": 7,
+      "t20": 8
+    },
+    "colors": ["Blue", "Yellow"],
+    "nickname": "Lions",
+    "homeGround": "R. Premadasa Stadium",
+    "totalMatches": 600,
+    "wins": 280,
+    "losses": 280,
+    "draws": 40,
+    "worldCupWins": {
+      "odi": 1,
+      "t20": 1
+    },
+    "notablePlayers": ["Kumar Sangakkara", "Muttiah Muralitharan", "Mahela Jayawardene", "Lasith Malinga"],
+    "imageUrl": "https://example.com/teams/sri-lanka.jpg"
+  }
+]

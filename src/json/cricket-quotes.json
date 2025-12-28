@@ -1,0 +1,152 @@
+[
+  {
+    "author": "Sachin Tendulkar",
+    "content": "Enjoy the game and chase your dreams. Dreams do come true!",
+    "tags": ["Inspirational", "Motivation"],
+    "authorSlug": "sachin-tendulkar",
+    "length": 59,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 1
+  },
+  {
+    "author": "MS Dhoni",
+    "content": "I never allow myself to be pressured.",
+    "tags": ["Wisdom", "Leadership"],
+    "authorSlug": "ms-dhoni",
+    "length": 43,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 2
+  },
+  {
+    "author": "Virat Kohli",
+    "content": "Self-belief and hard work will always earn you success.",
+    "tags": ["Success", "Determination"],
+    "authorSlug": "virat-kohli",
+    "length": 56,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 3
+  },
+  {
+    "author": "Sir Don Bradman",
+    "content": "Every ball is an event, a little drama within itself.",
+    "tags": ["Philosophy"],
+    "authorSlug": "don-bradman",
+    "length": 53,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 4
+  },
+  {
+    "author": "Shane Warne",
+    "content": "The key is to enjoy the journey and focus on the process, not just the results.",
+    "tags": ["Wisdom", "Process"],
+    "authorSlug": "shane-warne",
+    "length": 80,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 5
+  },
+  {
+    "author": "Brian Lara",
+    "content": "Cricket is a game that has given me everything in life.",
+    "tags": ["Gratitude"],
+    "authorSlug": "brian-lara",
+    "length": 56,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 6
+  },
+  {
+    "author": "Rahul Dravid",
+    "content": "You don't play for the crowd, you play for the country.",
+    "tags": ["Patriotism", "Dedication"],
+    "authorSlug": "rahul-dravid",
+    "length": 58,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 7
+  },
+  {
+    "author": "Wasim Akram",
+    "content": "Cricket is a game of nerves. The team that holds its nerves best will win.",
+    "tags": ["Strategy", "Mental Strength"],
+    "authorSlug": "wasim-akram",
+    "length": 75,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 8
+  },
+  {
+    "author": "Viv Richards",
+    "content": "I hit the ball hard. That's the way I play the game.",
+    "tags": ["Confidence"],
+    "authorSlug": "viv-richards",
+    "length": 53,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 9
+  },
+  {
+    "author": "Ricky Ponting",
+    "content": "You've got to perform consistently to become a champion.",
+    "tags": ["Excellence", "Consistency"],
+    "authorSlug": "ricky-ponting",
+    "length": 58,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 10
+  },
+  {
+    "author": "AB de Villiers",
+    "content": "Believe in yourself. Back yourself to get the job done.",
+    "tags": ["Belief", "Confidence"],
+    "authorSlug": "ab-de-villiers",
+    "length": 57,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 11
+  },
+  {
+    "author": "Kumar Sangakkara",
+    "content": "The spirit of cricket is about playing hard but playing fair.",
+    "tags": ["Sportsmanship", "Fair Play"],
+    "authorSlug": "kumar-sangakkara",
+    "length": 63,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 12
+  },
+  {
+    "author": "Steve Waugh",
+    "content": "Never give up. Just keep trying. Stay positive and believe in yourself.",
+    "tags": ["Perseverance", "Positivity"],
+    "authorSlug": "steve-waugh",
+    "length": 72,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 13
+  },
+  {
+    "author": "Kapil Dev",
+    "content": "When you play cricket for your nation, you have to give 100 percent.",
+    "tags": ["Commitment", "National Pride"],
+    "authorSlug": "kapil-dev",
+    "length": 72,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 14
+  },
+  {
+    "author": "Glenn McGrath",
+    "content": "Practice is the key to success. The more you practice, the luckier you get.",
+    "tags": ["Practice", "Success"],
+    "authorSlug": "glenn-mcgrath",
+    "length": 76,
+    "dateAdded": "2023-04-14",
+    "dateModified": "2023-04-14",
+    "id": 15
+  }
+]

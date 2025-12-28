@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "name": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "capacity": 100024,
+    "established": 1853,
+    "knownFor": "The largest stadium in the Southern Hemisphere and home to iconic Boxing Day Tests",
+    "imageUrl": "https://example.com/stadiums/mcg.jpg",
+    "latitude": -37.8200,
+    "longitude": 144.9834,
+    "homeTeam": "Victoria",
+    "floodlights": true,
+    "pitch": "Balanced pitch with good bounce",
+    "notableMatches": [
+      "1992 World Cup Final",
+      "2015 World Cup Final",
+      "Boxing Day Tests"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Lord's Cricket Ground",
+    "city": "London",
+    "country": "England",
+    "capacity": 31100,
+    "established": 1814,
+    "knownFor": "The Home of Cricket, headquarters of MCC and the most iconic cricket venue",
+    "imageUrl": "https://example.com/stadiums/lords.jpg",
+    "latitude": 51.5294,
+    "longitude": -0.1728,
+    "homeTeam": "Middlesex",
+    "floodlights": true,
+    "pitch": "Traditionally favors seam bowling",
+    "notableMatches": [
+      "1975 World Cup Final",
+      "1979 World Cup Final",
+      "1999 World Cup Final",
+      "2019 World Cup Final"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Eden Gardens",
+    "city": "Kolkata",
+    "country": "India",
+    "capacity": 68000,
+    "established": 1864,
+    "knownFor": "One of the oldest and most iconic cricket stadiums in India with passionate crowds",
+    "imageUrl": "https://example.com/stadiums/eden-gardens.jpg",
+    "latitude": 22.5645,
+    "longitude": 88.3433,
+    "homeTeam": "Bengal",
+    "floodlights": true,
+    "pitch": "Traditionally spin-friendly",
+    "notableMatches": [
+      "1987 World Cup Final",
+      "2001 Test: India vs Australia (VVS & Dravid partnership)",
+      "2016 World T20 Final"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Wankhede Stadium",
+    "city": "Mumbai",
+    "country": "India",
+    "capacity": 33108,
+    "established": 1974,
+    "knownFor": "Venue where India won the 2011 World Cup",
+    "imageUrl": "https://example.com/stadiums/wankhede.jpg",
+    "latitude": 18.9388,
+    "longitude": 72.8258,
+    "homeTeam": "Mumbai",
+    "floodlights": true,
+    "pitch": "Batting-friendly with good bounce",
+    "notableMatches": [
+      "2011 World Cup Final",
+      "Sachin Tendulkar's farewell Test"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sydney Cricket Ground",
+    "city": "Sydney",
+    "country": "Australia",
+    "capacity": 48000,
+    "established": 1848,
+    "knownFor": "Historic ground hosting New Year's Test matches",
+    "imageUrl": "https://example.com/stadiums/scg.jpg",
+    "latitude": -33.8917,
+    "longitude": 151.2245,
+    "homeTeam": "New South Wales",
+    "floodlights": true,
+    "pitch": "Traditionally spin-friendly in later days",
+    "notableMatches": [
+      "Don Bradman's 234 on debut",
+      "Steve Waugh's final Test"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "The Oval",
+    "city": "London",
+    "country": "England",
+    "capacity": 25500,
+    "established": 1845,
+    "knownFor": "Historic venue hosting the final Test of English summer",
+    "imageUrl": "https://example.com/stadiums/the-oval.jpg",
+    "latitude": 51.4839,
+    "longitude": -0.1150,
+    "homeTeam": "Surrey",
+    "floodlights": true,
+    "pitch": "Good batting track with some spin assistance",
+    "notableMatches": [
+      "First Test match",
+      "2005 Ashes deciding Test"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Newlands Cricket Ground",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "capacity": 25000,
+    "established": 1888,
+    "knownFor": "One of the most scenic cricket grounds with Table Mountain backdrop",
+    "imageUrl": "https://example.com/stadiums/newlands.jpg",
+    "latitude": -33.9756,
+    "longitude": 18.4667,
+    "homeTeam": "Western Province",
+    "floodlights": true,
+    "pitch": "Bouncy pitch favoring fast bowlers",
+    "notableMatches": [
+      "2003 World Cup matches",
+      "Historic Test matches"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "M. Chinnaswamy Stadium",
+    "city": "Bangalore",
+    "country": "India",
+    "capacity": 40000,
+    "established": 1969,
+    "knownFor": "High-scoring ground known for fast outfield and batting paradise",
+    "imageUrl": "https://example.com/stadiums/chinnaswamy.jpg",
+    "latitude": 12.9789,
+    "longitude": 77.5996,
+    "homeTeam": "Karnataka",
+    "floodlights": true,
+    "pitch": "Extremely batting-friendly with short boundaries",
+    "notableMatches": [
+      "IPL high-scoring matches",
+      "2011 World Cup matches"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Dubai International Cricket Stadium",
+    "city": "Dubai",
+    "country": "UAE",
+    "capacity": 25000,
+    "established": 2009,
+    "knownFor": "Modern stadium hosting Pakistan's home matches",
+    "imageUrl": "https://example.com/stadiums/dubai.jpg",
+    "latitude": 25.1851,
+    "longitude": 55.2578,
+    "homeTeam": "UAE National Team",
+    "floodlights": true,
+    "pitch": "Slow pitch favoring spinners",
+    "notableMatches": [
+      "Pakistan home Tests",
+      "IPL matches",
+      "2021 T20 World Cup"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Galle International Stadium",
+    "city": "Galle",
+    "country": "Sri Lanka",
+    "capacity": 20000,
+    "established": 1998,
+    "knownFor": "Picturesque coastal venue with historic fort in the background",
+    "imageUrl": "https://example.com/stadiums/galle.jpg",
+    "latitude": 6.0329,
+    "longitude": 80.2168,
+    "homeTeam": "Sri Lanka",
+    "floodlights": true,
+    "pitch": "Spin-friendly with variable bounce",
+    "notableMatches": [
+      "Matches after 2004 tsunami",
+      "Memorable Test matches"
+    ]
+  }
+]

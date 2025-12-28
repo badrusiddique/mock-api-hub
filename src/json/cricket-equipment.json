@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "title": "MRF Genius Elite Cricket Bat",
+    "description": "Premium English willow cricket bat endorsed by Virat Kohli, perfect for professional players",
+    "price": 399,
+    "discountPercentage": 15,
+    "rating": 4.8,
+    "stock": 45,
+    "brand": "MRF",
+    "category": "Bats",
+    "thumbnail": "https://example.com/products/mrf-bat-thumb.jpg",
+    "images": [
+      "https://example.com/products/mrf-bat-1.jpg",
+      "https://example.com/products/mrf-bat-2.jpg",
+      "https://example.com/products/mrf-bat-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "SG Nexus Plus Cricket Bat",
+    "description": "Kashmir willow bat with excellent balance and power for intermediate players",
+    "price": 149,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 78,
+    "brand": "SG",
+    "category": "Bats",
+    "thumbnail": "https://example.com/products/sg-bat-thumb.jpg",
+    "images": [
+      "https://example.com/products/sg-bat-1.jpg",
+      "https://example.com/products/sg-bat-2.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Kookaburra Ghost Pro Cricket Bat",
+    "description": "Lightweight English willow bat with superior stroke play capabilities",
+    "price": 425,
+    "discountPercentage": 8,
+    "rating": 4.9,
+    "stock": 32,
+    "brand": "Kookaburra",
+    "category": "Bats",
+    "thumbnail": "https://example.com/products/kook-bat-thumb.jpg",
+    "images": [
+      "https://example.com/products/kook-bat-1.jpg",
+      "https://example.com/products/kook-bat-2.jpg",
+      "https://example.com/products/kook-bat-3.jpg",
+      "https://example.com/products/kook-bat-4.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Adidas XT 5.0 Batting Gloves",
+    "description": "Professional-grade batting gloves with superior grip and protection",
+    "price": 89,
+    "discountPercentage": 12,
+    "rating": 4.6,
+    "stock": 120,
+    "brand": "Adidas",
+    "category": "Gloves",
+    "thumbnail": "https://example.com/products/adidas-gloves-thumb.jpg",
+    "images": [
+      "https://example.com/products/adidas-gloves-1.jpg",
+      "https://example.com/products/adidas-gloves-2.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Gray-Nicolls Predator3 Batting Pads",
+    "description": "Lightweight batting pads with enhanced mobility and protection",
+    "price": 125,
+    "discountPercentage": 5,
+    "rating": 4.7,
+    "stock": 65,
+    "brand": "Gray-Nicolls",
+    "category": "Protective Gear",
+    "thumbnail": "https://example.com/products/gn-pads-thumb.jpg",
+    "images": [
+      "https://example.com/products/gn-pads-1.jpg",
+      "https://example.com/products/gn-pads-2.jpg",
+      "https://example.com/products/gn-pads-3.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Masuri Vision Series Elite Cricket Helmet",
+    "description": "Top-tier cricket helmet with titanium grille and superior ventilation",
+    "price": 185,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "stock": 42,
+    "brand": "Masuri",
+    "category": "Protective Gear",
+    "thumbnail": "https://example.com/products/masuri-helmet-thumb.jpg",
+    "images": [
+      "https://example.com/products/masuri-helmet-1.jpg",
+      "https://example.com/products/masuri-helmet-2.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Puma One8 Virat Kohli Cricket Shoes",
+    "description": "Signature cricket shoes with exceptional grip and comfort for all playing conditions",
+    "price": 165,
+    "discountPercentage": 20,
+    "rating": 4.8,
+    "stock": 88,
+    "brand": "Puma",
+    "category": "Footwear",
+    "thumbnail": "https://example.com/products/puma-shoes-thumb.jpg",
+    "images": [
+      "https://example.com/products/puma-shoes-1.jpg",
+      "https://example.com/products/puma-shoes-2.jpg",
+      "https://example.com/products/puma-shoes-3.jpg",
+      "https://example.com/products/puma-shoes-4.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Kookaburra Turf Red Cricket Ball",
+    "description": "4-piece premium leather cricket ball for professional matches",
+    "price": 29,
+    "discountPercentage": 0,
+    "rating": 4.7,
+    "stock": 200,
+    "brand": "Kookaburra",
+    "category": "Balls",
+    "thumbnail": "https://example.com/products/kook-ball-thumb.jpg",
+    "images": [
+      "https://example.com/products/kook-ball-1.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "SG Test White Cricket Ball",
+    "description": "Premium white leather ball for limited-overs cricket",
+    "price": 25,
+    "discountPercentage": 8,
+    "rating": 4.5,
+    "stock": 150,
+    "brand": "SG",
+    "category": "Balls",
+    "thumbnail": "https://example.com/products/sg-ball-thumb.jpg",
+    "images": [
+      "https://example.com/products/sg-ball-1.jpg",
+      "https://example.com/products/sg-ball-2.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Gunn & Moore Diamond Cricket Kit Bag",
+    "description": "Spacious wheelie cricket kit bag with multiple compartments",
+    "price": 145,
+    "discountPercentage": 10,
+    "rating": 4.6,
+    "stock": 55,
+    "brand": "Gunn & Moore",
+    "category": "Bags",
+    "thumbnail": "https://example.com/products/gm-bag-thumb.jpg",
+    "images": [
+      "https://example.com/products/gm-bag-1.jpg",
+      "https://example.com/products/gm-bag-2.jpg",
+      "https://example.com/products/gm-bag-3.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "DSC Condor Velocity Cricket Gloves",
+    "description": "High-quality batting gloves with superior comfort and finger protection",
+    "price": 75,
+    "discountPercentage": 15,
+    "rating": 4.4,
+    "stock": 95,
+    "brand": "DSC",
+    "category": "Gloves",
+    "thumbnail": "https://example.com/products/dsc-gloves-thumb.jpg",
+    "images": [
+      "https://example.com/products/dsc-gloves-1.jpg",
+      "https://example.com/products/dsc-gloves-2.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "New Balance CK4030 Batting Pads",
+    "description": "Professional batting pads with anatomical design and ultra-lightweight construction",
+    "price": 135,
+    "discountPercentage": 12,
+    "rating": 4.7,
+    "stock": 48,
+    "brand": "New Balance",
+    "category": "Protective Gear",
+    "thumbnail": "https://example.com/products/nb-pads-thumb.jpg",
+    "images": [
+      "https://example.com/products/nb-pads-1.jpg",
+      "https://example.com/products/nb-pads-2.jpg"
+    ]
+  }
+]
